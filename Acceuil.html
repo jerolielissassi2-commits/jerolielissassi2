@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil</title>
+
+    <!-- Polices girly -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* ====== STYLE GLOBAL ====== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: linear-gradient(to bottom right, #6a0dad, #1a001f); /* 💜 Dégradé violet → noir */
+            font-family: 'Quicksand', sans-serif;
+            color: #f8f5ff;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Pacifico', cursive;
+            color: #f4e5ff;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-top: 20px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: #d8b4f8;
+        }
+
+        h3 {
+            font-size: 1.6rem;
+            color: #c8a2f0;
+        }
+
+        h4 {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: #e0c6ff;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            line-height: 1.8;
+            color: #f0eaff;
+        }
+
+        strong {
+            color: #e0b3ff;
+        }
+
+        /* ====== ENCARTS ====== */
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            max-width: 700px;
+            margin: 25px auto;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            backdrop-filter: blur(8px);
+            transition: transform 0.3s ease;
+        }
+
+        .section:hover {
+            transform: scale(1.02);
+        }
+
+        /* ====== ANIMATION ====== */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        body {
+            animation: fadeIn 1s ease-out;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1><strong>Bonjour tout le monde 💜</strong></h1>
+
+    <div class="section">
+        <h1>Bienvenue sur mon site web</h1>
+        <p>Je suis ravie de vous accueillir ici 🌸<br/>
+        Ce site est mon tout premier projet, un petit espace simple pour partager un peu de moi et ce que j’apprends 💻✨</p>
+    </div>
+
+    <div class="section">
+        <h2>À propos de moi</h2>
+        <p>Je m'appelle <strong>LISSASSI Jérolie Grâcia Jenifer</strong>.<br/>
+        Je suis une étudiante passionnée et curieuse, qui aime apprendre et créer 🌟</p>
+    </div>
+
+    <div class="section">
+        <h3>Ce que je fais actuellement</h3>
+        <p>Je découvre le monde du web et je construis peu à peu mes premiers sites.  
+        J'espère continuer à progresser et à créer des projets dont je serai fière 💪🦋</p>
+    </div>
+
+    <div class="section">
+        <h4>Contente de vous accueillir ☺😌<br/>J’espère que vous vous plairez ici 💜</h4>
+    </div>
+
+</body>
+</html>

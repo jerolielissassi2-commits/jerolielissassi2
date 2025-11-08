@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>En-tête du site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    header {
+      width: 100%;
+      background-color: #6a0dad; /* violet doux */
+      border-bottom: 5px solid #4b0082;
+      border-radius: 0 0 20px 20px;
+      padding: 20px 40px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+      flex-wrap: wrap;
+    }
+
+    .logo-container {
+      text-align: center;
+      flex: 1;
+    }
+
+    .logo-container img {
+      max-width: 120px;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .logo-container img:hover {
+      transform: scale(1.05);
+    }
+
+    .header-center {
+      flex: 2;
+      text-align: center;
+    }
+
+    .header-center h1 {
+      margin: 10px 0;
+      font-size: 28px;
+    }
+
+    .header-center a {
+      text-decoration: none;
+      color: #ffe;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .header-center a:hover {
+      color: #ffd700;
+    }
+
+    hr {
+      margin: 30px auto;
+      width: 80%;
+      border: none;
+      height: 1px;
+      background-color: #ddd;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .header-center h1 {
+        font-size: 22px;
+      }
+
+      .logo-container img {
+        max-width: 90px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <!-- Logo de gauche -->
+    <div class="logo-container">
+      <a href="https://enseignementsuperieur.gouv.bj" target="_blank">
+        <img src="ministere.jpg" alt="Logo Ministère">
+      </a>
+    </div>
+
+    <!-- Texte central -->
+    <div class="header-center">
+      <h1>Bienvenue sur mon site web</h1>
+      <a href="#X">LISSASSI Jérolie Grâcia Jenifer</a>
+    </div>
+
+    <!-- Logo de droite -->
+    <div class="logo-container">
+      <a href="https://pigier-benin.com" target="_blank">
+        <img src="pigier.jpg" alt="Logo Pigier">
+      </a>
+    </div>
+  </header>
+
+  <hr>
+
+</body>
+</html>

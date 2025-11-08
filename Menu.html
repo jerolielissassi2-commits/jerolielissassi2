@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* RESET DE BASE */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #6a0dad, #ffb347); /* violet -> orange pastel */
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        li a {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #ffffffcc; /* blanc semi-transparent */
+            color: #333;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        li a:hover {
+            background-color: #ffdab9; /* couleur pêche */
+            color: #6a0dad; /* violet */
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            li a {
+                width: 200px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <ul>
+        <li><a href="Page1.html" target="fenetreC">Page 1</a></li>
+        <li><a href="Page2.html" target="fenetreC">Page 2</a></li>
+        <li><a href="Page3.html" target="fenetreC">Page 3</a></li>
+        <li><a href="Page4.html" target="fenetreC">Page 4</a></li>
+        <li><a href="Tableau.html" target="fenetreC">Tableau</a></li>
+        <li><a href="Formulaire.html" target="fenetreC">Formulaire</a></li>
+        <li><a href="CV.html" target="fenetreC">CV</a></li>
+    </ul>
+
+</body>
+</html>

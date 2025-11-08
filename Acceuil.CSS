@@ -1,0 +1,164 @@
+/* Réinitialisation de base */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5; /* Fond doux et professionnel */
+    color: #2c2c2c;
+}
+
+/* Conteneur principal du CV */
+#cv-container {
+    display: flex;
+    width: 950px;
+    margin: 50px auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    min-height: 1200px;
+}
+
+/* Colonne latérale */
+#sidebar {
+    width: 100%;
+    background-color: #f7f9fb;
+    padding: 40px 25px;
+    box-sizing: border-box;
+    border-right: 1px solid #e0e0e0;
+}
+
+#sidebar h2 {
+    color: #1e3a8a;
+    font-size: 1.1em;
+    border: none;
+    padding-bottom: 0;
+    margin-bottom: 10px;
+}
+
+#sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#sidebar li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+    position: relative;
+}
+
+#sidebar li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #1e3a8a;
+}
+
+/* Contenu principal */
+#main-content {
+    width: 70%;
+    padding: 50px 40px;
+    box-sizing: border-box;
+}
+
+/* Titres principaux */
+h1 {
+    font-size: 2.5em;
+    color: #1e3a8a;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 1.2em;
+    color: #1e3a8a;
+    text-transform: uppercase;
+    margin-top: 30px;
+    border-bottom: 2px solid #1e3a8a;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/* Sous-titres */
+h3 {
+    font-size: 1.05em;
+    color: #333;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+/* Section du profil en haut */
+.header-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Image ou icône de profil */
+#profile-icon {
+    width: 110px;
+    height: 110px;
+    border: 3px solid #1e3a8a;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    font-size: 3.5em;
+    color: #1e3a8a;
+}
+
+/* Sections d’expérience et de formation */
+.job-item,
+.course-item {
+    margin-bottom: 30px;
+}
+
+.job-item h3,
+.course-item h3 {
+    color: #1e3a8a;
+    margin-top: 0;
+}
+
+.date {
+    font-style: italic;
+    color: #888;
+    font-size: 0.9em;
+    margin: -6px 0 10px 0;
+}
+
+/* Compétences */
+.skills ul,
+.experience ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.skills ul li {
+    background-color: #e0e7ff;
+    color: #1e3a8a;
+    padding: 6px 12px;
+    margin: 6px 6px 6px 0;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #cv-container {
+        flex-direction: column;
+        width: 90%;
+        min-height: auto;
+    }
+
+    #sidebar, #main-content {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }

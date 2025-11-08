@@ -1,0 +1,147 @@
+<!DOCTYPE HTML>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mon Site</title>
+  <!-- Polices Google (Pacifico pour les titres, Quicksand pour le texte) -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ====== RESET ====== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: #e8e0f5; /* 💜 Violet pastel doux */
+      color: #2c3e50;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Pacifico', cursive;
+      font-weight: 400;
+      color: #7b4ab4; /* 💜 Violet plus soutenu pour les titres */
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3rem;
+      letter-spacing: 1.5px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      font-size: 1.7rem;
+    }
+
+    h4 {
+      font-size: 1.3rem;
+      font-weight: 400;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-top: 10px;
+      text-align: center;
+      line-height: 1.8;
+      color: #4b4b4b;
+    }
+
+    strong {
+      color: #7b4ab4;
+      font-weight: 600;
+    }
+
+    /* ====== CARDS ====== */
+    .card {
+      background: white;
+      width: 100%;
+      max-width: 650px;
+      padding: 30px 25px;
+      border-radius: 25px;
+      box-shadow: 0 10px 25px rgba(123, 74, 180, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(123, 74, 180, 0.25);
+    }
+
+    /* ====== ANIMATIONS ====== */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      animation: fadeIn 0.8s ease forwards;
+    }
+
+    /* ====== EMOJIS ====== */
+    .emoji {
+      font-size: 1.5rem;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #7b4ab4;
+      font-size: 0.9rem;
+      font-weight: 400;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1><strong>Bonjour tout le monde</strong></h1>
+    <h2>Bienvenue sur mon site web 💜</h2>
+  </div>
+
+  <div class="card">
+    <h2>Je me présente</h2>
+    <p>
+      Je m'appelle <strong>LISSASSI Jérolie Grâcia Jenifer</strong> ✨<br>
+      Née le <strong>10 janvier 2007</strong>, étudiante en <strong>RMS2 à Pigier Bénin</strong>.<br>
+      J'habite à <strong>Cotonou</strong>, quartier Saint Rita, entourée de ma famille et de mes amis 🌸<br>
+      Statut actuel : <strong>célibataire</strong> 🤭
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Ce que je fais actuellement</h3>
+    <p>
+      Je crée mon <strong>premier site web</strong> 💻✨<br>
+      Une belle aventure dont je suis déjà fière 💪🌷
+    </p>
+  </div>
+
+  <div class="card">
+    <h4>
+      Contente de vous accueillir <span class="emoji">☺😌</span><br>
+      J’espère que vous allez vous y plaire <span class="emoji">🤞🏼🦋❤</span>
+    </h4>
+  </div>
+
+  <footer>
+    © 2025 — Fait avec 💜 par Lissassi Jérolie
+  </footer>
+
+</body>
+</html>

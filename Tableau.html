@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tableaux HTML</title>
+  <!-- Import de la police girly -->
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: #d8b7f4; /* violet doux pastel */
+      font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+      color: #333;
+      padding: 30px;
+      margin: 0;
+      min-height: 100vh;
+    }
+
+    h2 {
+      text-align: center;
+      font-weight: 700;
+      margin-bottom: 15px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+      font-size: 1.8rem;
+      color: #4b2d77;
+    }
+
+    table {
+      width: 300px;
+      margin: 0 auto 40px auto;
+      border-collapse: collapse;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+      border-radius: 12px;
+      overflow: hidden;
+      background-color: #fff;
+      color: #333;
+      font-size: 1.1rem;
+    }
+
+    th, td {
+      padding: 12px 15px;
+      border: 1px solid #333;
+      text-align: center;
+      vertical-align: middle;
+      height: 50px;
+      position: relative;
+      overflow: visible;
+    }
+
+    /* RGL2 texte rouge et gras avec fond blanc */
+    .rgl2-cell {
+      background-color: #fff;
+      color: #e74c3c;
+      font-weight: bold;
+    }
+
+    /* RGL3 fond vert, texte blanc, penché */
+    .rgl3-cell {
+      background-color: #27ae60;
+      color: #fff;
+    }
+    .rgl3-text {
+      display: inline-block;
+      transform: rotate(-15deg);
+      transform-origin: center center;
+      line-height: 50px;
+      width: 100%;
+    }
+
+    /* Texte vertical pour RMS1 */
+    .vertical-text {
+      display: inline-block;
+      transform: rotate(-90deg);
+      transform-origin: center center;
+      color: inherit;
+      white-space: nowrap;
+    }
+
+    /* RMS3 fond vert */
+    .rms3-cell {
+      background-color: #27ae60;
+      color: #fff;
+    }
+
+    /* Cellules fusionnées */
+    td[colspan], td[rowspan] {
+      background-color: #fff;
+      color: #333;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <h2>Tableau 1</h2>
+  <table>
+    <tr>
+      <td colspan="2">RGL1</td>
+    </tr>
+    <tr>
+      <td class="rgl2-cell">RGL2</td>
+      <td class="rgl3-cell"><div class="rgl3-text">RGL3</div></td>
+    </tr>
+  </table>
+
+  <h2>Tableau 2</h2>
+  <table>
+    <tr>
+      <td rowspan="2"><div class="vertical-text">RMS1</div></td>
+      <td>RMS2</td>
+    </tr>
+    <tr>
+      <td class="rms3-cell">RMS3</td>
+    </tr>
+  </table>
+
+  <h2>Tableau 3</h2>
+  <table>
+    <tr>
+      <td colspan="3">A</td>
+    </tr>
+    <tr>
+      <td rowspan="2">B</td>
+      <td colspan="2">C</td>
+    </tr>
+    <tr>
+      <td>D</td>
+      <td>E</td>
+    </tr>
+  </table>
+</body>
+</html>

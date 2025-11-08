@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV - LISSASSI Jérolie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #4b0082, #000000);
+      color: #fff;
+      padding: 40px 20px;
+    }
+
+    #cv-container {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 1100px;
+      margin: auto;
+      background-color: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+      color: #333;
+    }
+
+    /* SIDEBAR */
+    #sidebar {
+      background-color: #4b0082;
+      color: #fff;
+      padding: 40px 25px;
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .header-section {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .header-section img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .header-section h1 {
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+
+    .header-section h3 {
+      font-size: 14px;
+      font-weight: 300;
+    }
+
+    h3.section-title {
+      border-bottom: 1px solid #fff;
+      margin-bottom: 10px;
+      padding-bottom: 5px;
+      font-size: 16px;
+    }
+
+    .contact-info p,
+    .languages p,
+    .interests p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .skills ul {
+      padding-left: 20px;
+    }
+
+    .skills ul li {
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    /* MAIN CONTENT */
+    #main-content {
+      flex: 2;
+      padding: 40px;
+      background-color: #f9f9f9;
+    }
+
+    section {
+      margin-bottom: 35px;
+    }
+
+    h2 {
+      font-size: 22px;
+      color: #4b0082;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .job-item, .course-item {
+      background-color: #fff;
+      border-left: 4px solid #4b0082;
+      padding: 15px 20px;
+      margin-top: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    .job-item h3,
+    .course-item h3 {
+      font-size: 16px;
+      margin-bottom: 5px;
+      color: #222;
+    }
+
+    .institution {
+      font-weight: 600;
+    }
+
+    .date {
+      font-size: 13px;
+      font-style: italic;
+      color: #666;
+    }
+
+    .job-item ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .job-item ul li {
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      #cv-container {
+        flex-direction: column;
+      }
+
+      #main-content {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="cv-container">
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <div class="header-section">
+        <!-- Tu peux ajouter une vraie photo ici -->
+        <img src="jéro1.jpg" alt="Photo de profil">
+        <h1>LISSASSI Jérolie Grâcia Jenifer</h1>
+        <h3>Étudiante en Réseaux, Mobilité et Sécurité</h3>
+      </div>
+
+      <section class="contact-info">
+        <h3 class="section-title">📞 CONTACT</h3>
+        <p>Cotonou, Bénin, St Rita</p>
+        <p>Email : jerolielissassi2@gmail.com</p>
+        <p>Téléphone : +229 01 42 08 80 83</p>
+      </section>
+
+      <section class="skills">
+        <h3 class="section-title">🧠 COMPÉTENCES</h3>
+        <ul>
+          <li>Esprit d'équipe</li>
+          <li>Polyvalente</li>
+          <li>Créativité</li>
+        </ul>
+      </section>
+
+      <section class="languages">
+        <h3 class="section-title">🌍 LANGUES</h3>
+        <p>Français (Courant)</p>
+      </section>
+
+      <section class="interests">
+        <h3 class="section-title">❤️ CENTRES D'INTÉRÊT</h3>
+        <p>Lecture, Musique, Discuter</p>
+      </section>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="main-content">
+      <section class="profile">
+        <h2>PROFIL</h2>
+        <p>
+          Étudiante en Réseaux Informatiques avec une passion pour la cybersécurité. Je possède des bases solides en cryptographie, systèmes d'exploitation, et sécurisation des infrastructures. Curieuse, sérieuse et motivée, je m'investis pleinement dans mon parcours pour devenir une professionnelle accomplie du numérique.
+        </p>
+      </section>
+
+      <section class="experience">
+        <h2>EXPÉRIENCES</h2>
+        <div class="job-item">
+          <h3>Stage à Quality Corporate</h3>
+          <p class="date">Août 2025</p>
+          <ul>
+            <li>Découverte du fonctionnement d’un environnement professionnel en réseau.</li>
+            <li>Participation à des tâches de configuration réseau, segmentation, et surveillance des systèmes.</li>
+            <li>Assistance à l’administrateur réseau pour mieux comprendre les enjeux du métier.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="education">
+        <h2>FORMATION</h2>
+        <div class="course-item">
+          <h3>Licence 2 - Réseaux, Mobilité et Sécurité</h3>
+          <p class="institution">Pigier Bénin</p>
+          <p class="date">En cours</p>
+        </div>
+        <div class="course-item">
+          <h3>Baccalauréat série D</h3>
+          <p class="institution">Collège catholique Saint Michel de Cotonou</p>
+          <p class="date">2024</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>

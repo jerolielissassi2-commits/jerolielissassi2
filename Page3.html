@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Bienvenue sur mon site web - LISSASSI Jérolie Grâcia Jenifer</title>
+
+    <!-- 🌸 Polices girly -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* 🌟 Style Global */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom right, #6a0dad, #000);
+            color: #f8f5ff;
+            line-height: 1.8;
+            animation: fadeIn 1s ease-in;
+        }
+
+        /* 🌸 HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 20px 30px;
+            border-bottom: 2px solid #b084e8;
+            backdrop-filter: blur(10px);
+        }
+
+        header div {
+            text-align: center;
+            flex: 1;
+        }
+
+        header img {
+            height: 120px;
+            border-radius: 15px;
+            border: 2px solid #d1a8ff;
+            box-shadow: 0 0 10px rgba(209, 168, 255, 0.4);
+        }
+
+        header h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 2rem;
+            color: #e0b3ff;
+            margin-bottom: 5px;
+        }
+
+        header p, header a {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #ffd6ff;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #ffd700;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        /* 🌸 Sections */
+        section, #formations, #loisirs, #situation_pro {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            margin: 30px auto;
+            max-width: 850px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover, #formations:hover, #loisirs:hover, #situation_pro:hover {
+            transform: scale(1.02);
+        }
+
+        /* 🌼 Titres */
+        h2 {
+            font-family: 'Pacifico', cursive;
+            border-bottom: 2px solid #d1a8ff;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+            color: #f3dbff;
+            font-size: 1.8rem;
+            text-align: center;
+        }
+
+        h3, h4 {
+            font-family: 'Pacifico', cursive;
+            color: #f4e5ff;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+            text-align: left;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        strong {
+            color: #e0b3ff;
+        }
+
+        p {
+            text-align: justify;
+            font-size: 1.05rem;
+            color: #f5ebff;
+        }
+
+        /* 📸 Slider */
+        .photo-slider {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            overflow: hidden;
+            margin: 25px auto;
+            border: 3px solid #e0b3ff;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(224, 179, 255, 0.5);
+        }
+
+        .slides {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            width: 300%;
+        }
+
+        .slides img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .prev, .next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0,0,0,0.4);
+            color: #fff;
+            border: none;
+            font-size: 22px;
+            padding: 5px 10px;
+            cursor: pointer;
+            border-radius: 50%;
+            transition: background 0.3s;
+        }
+
+        .prev:hover, .next:hover {
+            background-color: rgba(0,0,0,0.7);
+        }
+
+        .prev {
+            left: 5px;
+        }
+
+        .next {
+            right: 5px;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background-color: #c8a2f0;
+            margin: 40px auto;
+            width: 80%;
+        }
+
+        /* 🌸 Responsive */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+            header div {
+                margin-bottom: 15px;
+            }
+        }
+
+        /* 🌟 Animation d'apparition */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div>
+            <a href="https://enseignementsuperieur.gouv.bj" target="_blank">
+                <img src="ministere.jpg" alt="Logo Ministère">
+            </a>
+        </div>
+
+        <div>
+            <h1>Bienvenue sur mon site web</h1>
+            <!-- ✅ Ton nom est maintenant un vrai lien vers la section pro -->
+            <a href="#situation_pro" style="text-decoration: underline;">LISSASSI Jérolie Grâcia Jenifer</a>
+        </div>
+
+        <div>
+            <a href="https://pigier-benin.com" target="_blank">
+                <img src="pigier.jpg" alt="Logo Pigier">
+            </a>
+        </div>
+    </header>
+
+    <section>
+        <h2>I - Informations personnelles</h2>
+        <ul>
+            <li><strong>Nom :</strong> LISSASSI</li>
+            <li><strong>Prénom :</strong> Jérolie Grâcia Jenifer</li>
+            <li><strong>Sexe :</strong> Féminin</li>
+            <li><strong>Contact :</strong> 0142088083</li>
+            <li><strong>Email :</strong> jerolielissassi2@gmail.com</li>
+        </ul>
+
+        <!-- 📸 Slider -->
+        <div class="photo-slider">
+            <div class="slides">
+                <a href="page2.html"><img src="jéro1.jpg" alt="Photo 1"></a>
+                <a href="page2.html"><img src="jéro2.jpg" alt="Photo 2"></a>
+                <a href="page2.html"><img src="jéro3.jpg" alt="Photo 3"></a>
+            </div>
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+        <p style="text-align: center;">📷 Cliquez sur une photo pour accéder à la page suivante.</p>
+    </section>
+
+    <div id="formations">
+        <h2>II - Mes Formations</h2>
+        <ul>
+            <li><strong>CEP :</strong> Certificat d'Études Primaires</li>
+            <li><strong>BEPC :</strong> Brevet d'Études du Premier Cycle</li>
+            <li><strong>BAC :</strong> Baccalauréat</li>
+        </ul>
+    </div>
+
+    <div id="loisirs">
+        <h2>III - Mes Loisirs</h2>
+        <ul>
+            <li><strong>Manger :</strong> Découvrir de nouvelles saveurs 🍜</li>
+            <li><strong>Discuter :</strong> Échanger et apprendre des autres 💬</li>
+            <li><strong>Musique :</strong> Écouter différents styles 🎧</li>
+        </ul>
+    </div>
+
+    <div id="situation_pro">
+        <h2>IV - Situation professionnelle</h2>
+        <p>
+            Je suis actuellement en deuxième année de Réseaux, Mobilité et Sécurité à Pigier Bénin. Cette formation me permet de développer mes compétences et d’évoluer dans le monde du numérique.
+        </p>
+        <p>
+            J’ai eu l’occasion de travailler sur des projets concrets en réseau et en sécurité informatique, ce qui m’a permis d’acquérir une bonne expérience pratique et une meilleure compréhension des enjeux actuels.
+        </p>
+        <p>
+            Mon objectif est de progresser, d’apprendre encore plus et de saisir des opportunités dans le domaine des réseaux et de la cybersécurité.
+        </p>
+        <p>
+            Plus tard, j’aimerais devenir <strong>administratrice réseau</strong> dans une grande structure. Je crois qu’avec de la passion et de la persévérance, tout est possible ✨
+        </p>
+    </div>
+
+    <!-- 🪄 Slider Script -->
+    <script>
+        let slideIndex = 0;
+        const slides = document.querySelector('.slides');
+        const totalSlides = slides.children.length;
+
+        document.querySelector('.next').addEventListener('click', () => {
+            slideIndex = (slideIndex + 1) % totalSlides;
+            updateSlide();
+        });
+
+        document.querySelector('.prev').addEventListener('click', () => {
+            slideIndex = (slideIndex - 1 + totalSlides) % totalSlides;
+            updateSlide();
+        });
+
+        function updateSlide() {
+            slides.style.transform = `translateX(-${slideIndex * 200}px)`;
+        }
+    </script>
+</body>
+</html>

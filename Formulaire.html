@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulaire Girly ✨</title>
+  <!-- Police girly -->
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* 🌸 Style global */
+    body {
+      background: linear-gradient(135deg, #d8b7f4, #e7d0fa);
+      font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+      color: #4b2d77;
+      margin: 0;
+      padding: 40px 20px;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* 🪄 Conteneur principal */
+    .container {
+      background-color: #ffffffcc;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+      max-width: 450px;
+      width: 100%;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #4b2d77;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.15);
+    }
+
+    /* 📝 Champs du formulaire */
+    form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 700;
+      color: #4b2d77;
+    }
+
+    form input,
+    form select,
+    form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 2px solid #b085d6;
+      border-radius: 12px;
+      background-color: #fff;
+      font-size: 1rem;
+      font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+      transition: 0.3s ease;
+    }
+
+    form input:focus,
+    form select:focus,
+    form textarea:focus {
+      outline: none;
+      border-color: #8e44ad;
+      box-shadow: 0 0 8px rgba(142, 68, 173, 0.4);
+    }
+
+    form textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    /* 🌟 Bouton */
+    form button {
+      background-color: #a66dd4;
+      color: white;
+      font-size: 1.1rem;
+      font-weight: 700;
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      width: 100%;
+      transition: 0.3s ease;
+      font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+    }
+
+    form button:hover {
+      background-color: #8e44ad;
+      box-shadow: 0 4px 10px rgba(142, 68, 173, 0.4);
+      transform: scale(1.03);
+    }
+
+    p.message {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 1rem;
+      color: #4b2d77;
+    }
+
+    /* 📱 Responsive */
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>💌 Formulaire d’inscription</h1>
+    <form>
+      <label for="prenom">Prénom</label>
+      <input type="text" id="prenom" name="prenom" placeholder="Ton prénom..." required>
+
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" name="nom" placeholder="Ton nom..." required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
+
+      <label for="pays">Pays</label>
+      <select id="pays" name="pays" required>
+        <option value="">-- Sélectionne ton pays --</option>
+        <option value="france">France</option>
+        <option value="canada">Canada</option>
+        <option value="belgique">Belgique</option>
+        <option value="suisse">Suisse</option>
+        <option value="benin">Bénin</option>
+      </select>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Ton petit mot ici..."></textarea>
+
+      <button type="submit">Envoyer ✨</button>
+    </form>
+    <p class="message">Merci d’avoir rempli ce formulaire 💜</p>
+  </div>
+</body>
+</html>
